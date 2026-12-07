@@ -1,13 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hatazpit.co.il/</loc></url>
   <url><loc>https://hatazpit.co.il/about.html</loc></url>
   <url><loc>https://hatazpit.co.il/accessibility.html</loc></url>
   <url><loc>https://hatazpit.co.il/contact.html</loc></url>
+  <url><loc>https://hatazpit.co.il/diagnostics/assessment.html</loc></url>
   <url><loc>https://hatazpit.co.il/disclaimer.html</loc></url>
-  <url><loc>https://hatazpit.co.il/privacy.html</loc></url>
-  <url><loc>https://hatazpit.co.il/sitemap.html</loc></url>
-  <url><loc>https://hatazpit.co.il/knowledge/index.html</loc></url>
+  <url><loc>https://hatazpit.co.il/</loc></url>
+  <url><loc>https://hatazpit.co.il/knowledge.html</loc></url>
   <url><loc>https://hatazpit.co.il/knowledge/annual-budget.html</loc></url>
   <url><loc>https://hatazpit.co.il/knowledge/audit-readiness.html</loc></url>
   <url><loc>https://hatazpit.co.il/knowledge/committee-management.html</loc></url>
@@ -24,10 +23,13 @@
   <url><loc>https://hatazpit.co.il/knowledge/private-donors.html</loc></url>
   <url><loc>https://hatazpit.co.il/knowledge/risk-management.html</loc></url>
   <url><loc>https://hatazpit.co.il/knowledge/section-46.html</loc></url>
+  <url><loc>https://hatazpit.co.il/knowledge/support-simulator.html</loc></url>
   <url><loc>https://hatazpit.co.il/knowledge/tireless-manager-assistant.html</loc></url>
   <url><loc>https://hatazpit.co.il/knowledge/transparency-reporting.html</loc></url>
   <url><loc>https://hatazpit.co.il/knowledge/trial-balance.html</loc></url>
   <url><loc>https://hatazpit.co.il/knowledge/vaad-amuta.html</loc></url>
   <url><loc>https://hatazpit.co.il/knowledge/volunteers.html</loc></url>
   <url><loc>https://hatazpit.co.il/knowledge/work-plan.html</loc></url>
+  <url><loc>https://hatazpit.co.il/privacy.html</loc></url>
+  <url><loc>https://hatazpit.co.il/sitemap.html</loc></url>
 </urlset>

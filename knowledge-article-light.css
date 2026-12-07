@@ -1,0 +1,67 @@
+/* מאמרי הידע באפליקציה: כותרת האתר החדשה + לוח קריאה בהיר (כמו 1.1, ז' בדצמבר 2026). נטען אחרי ה-CSS המוטמע של כל מאמר. */
+body.new-look{padding-top:0}
+body.new-look .article-shell{padding-top:82px}
+@media(max-width:680px){body.new-look .article-shell{padding-top:70px}}
+.article-layout{margin-block:56px 0;padding:56px 52px 64px;border-radius:28px;background:#f5efe0;box-shadow:0 16px 34px rgba(0,0,0,.4)}
+.article-layout .article-content h2{color:#123a32;border-top-color:rgba(18,58,50,.16)}
+.article-layout .article-content h3,.article-layout .article-content strong{color:#0c211c}
+.article-layout .article-content p,.article-layout .article-content ul,.article-layout .article-content ol{color:#2c3e38}
+.article-layout .article-content a{color:#0c6e5e;border-bottom-color:rgba(12,110,94,.4)}
+.article-layout .article-content li::marker{color:#0c8f7c}
+.article-layout .article-content blockquote,.article-layout .article-content .pull-quote{background:rgba(28,182,161,.14);color:#0c211c;border-right-color:#1cb6a1}
+.article-layout .article-content .disclosure{background:rgba(232,173,78,.16);border-color:rgba(138,90,0,.35);color:#4a3a14}
+.article-layout .article-content .closing-line{border-top-color:rgba(18,58,50,.18);color:#4a5e57}
+.article-layout .article-content .cta-sim{border-color:rgba(12,110,94,.6);background:rgba(28,182,161,.1);color:#123a32}
+.article-layout .article-content .btn.primary{color:#06231d;border-bottom:0}
+.article-layout .article-orientation,.article-layout .team-prompts{background:rgba(18,58,50,.06);border-color:rgba(18,58,50,.16)}
+.article-layout .article-orientation h2,.article-layout .team-prompts h2{color:#123a32;border:0}
+.article-layout .article-orientation p,.article-layout .team-prompts p,.article-layout .article-boundary{color:#4a5e57!important}
+.article-layout .team-prompts ul,.article-layout .team-prompts li{color:#2c3e38}
+.article-layout .article-rail{background:rgba(18,58,50,.06);border-color:rgba(18,58,50,.16)}
+.article-layout .article-rail>p{color:#4a5e57}
+.article-layout .article-rail nav{border-top-color:rgba(18,58,50,.16)}
+.article-layout .article-rail nav a{color:#2c3e38;border-bottom-color:rgba(18,58,50,.16)}
+.article-layout .article-rail nav a:hover{color:#0c211c}
+.article-layout .article-rail .all-articles{color:#0c6e5e}
+.article-layout table,.article-layout th,.article-layout td{border-color:rgba(18,58,50,.16)}
+.article-layout th{background:rgba(28,182,161,.14);color:#0c211c}
+body.new-look .nl-footer{margin-top:80px}
+@media(max-width:900px){.article-layout{padding:36px 26px 44px}}
+@media(max-width:680px){.article-layout{margin-inline:-6px;padding:28px 18px 38px;border-radius:22px}}
+
+/* כפתורי קריאה לפעולה: חץ עגול אחיד כמו בדף הבית, וסמל המד של הסימולטור */
+.article-content .cta-row .btn,.article-content .cta-row .cta-sim{display:inline-flex;align-items:center;gap:12px;border-bottom:0}
+.article-content .cta-sim-icon{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgba(12,110,94,.14);color:#0c6e5e}
+.article-content .cta-row .arrow-circle{width:28px;height:28px;font-size:1.35rem;margin-inline-start:4px}
+.article-content .cta-row .btn.primary .arrow-circle{border-color:rgba(6,35,29,.7)}
+
+/* פאנל שיתוף בלי שורת הסבר: בלי רווח ריק מתחת לכפתורים */
+.share-panel .share-status:empty{display:none}
+.share-panel{padding-block:16px}
+
+/* כפתור חזרה למעלה במאמרים: זהה לאפליקציה */
+.back-to-top{position:fixed;left:24px;bottom:24px;z-index:150;width:52px;height:52px;padding:0;border:0;border-radius:50%;background:#2fd6c0;color:#06231d;cursor:pointer;box-shadow:0 10px 28px rgba(0,0,0,.35);transition:transform .18s ease}
+.back-to-top:hover,.back-to-top:focus-visible{transform:translateY(-3px)}
+.back-to-top[hidden]{display:none}
+.back-to-top .arrow-circle{width:100%;height:100%;border:0;font-size:1.5rem;font-weight:700;display:grid;place-items:center;transform:rotate(90deg)}
+@media(max-width:680px){.back-to-top{left:16px;bottom:16px;width:46px;height:46px}}
+
+/* כפתורי CTA במאמרים (גרסה ב', נבחרה 7.12.26): ראשי טורקיז, שני כהה; שניהם עם חץ עגול אחיד */
+.article-layout .article-content .cta-row{gap:14px}
+.article-layout .article-content .cta-row .btn,.article-layout .article-content .cta-row .cta-sim{min-height:58px;padding:10px 12px 10px 24px;border-radius:999px;font-weight:700;font-size:1.05rem;text-decoration:none;border:0;gap:12px}
+.article-layout .article-content .cta-row .btn.primary{background:linear-gradient(135deg,#2fd6c0,#1cb6a1);color:#06231d}
+.article-layout .article-content .cta-row .cta-sim{background:#0c211c;color:#f5efe0;padding-right:20px}
+.article-layout .article-content .cta-row .cta-sim-icon{width:auto;height:auto;background:transparent;border-radius:0;color:#2fd6c0}
+.article-layout .article-content .cta-row .cta-sim-icon svg{width:22px;height:22px}
+.article-layout .article-content .cta-row .arrow-circle{width:34px;height:34px;font-size:1.5rem;margin-inline-start:0;border:1px solid currentColor}
+.article-layout .article-content .cta-row .btn.primary .arrow-circle{border-color:rgba(6,35,29,.7)}
+
+/* בלי עמודת ניווט צדדית: עמודת טקסט אחת ממורכזת בלוח הבהיר */
+.article-layout{display:block;padding-inline:clamp(24px,6vw,72px)}
+.article-layout .article-content{max-width:800px;margin-inline:auto}
+
+/* כרטיס הסיום: נפרד מלוח הקריאה (כהה, עם רווח), לא קרם צמוד לקרם */
+.article-closing{margin-top:48px;background:#12332b;color:#eef4f1;border:1px solid rgba(255,255,255,.13)}
+.article-closing p{color:#8be8db}
+.article-closing a{border-color:rgba(238,244,241,.5);color:#eef4f1}
+.article-closing a:hover{background:rgba(238,244,241,.08)}

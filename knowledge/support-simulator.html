@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>בדיקת הזדמנות תמיכה | התצפית</title>
+<title>בדיקת הזדמנות תמיכה | התצפית</title><meta property="og:type" content="article"><meta property="og:url" content="https://hatazpit.co.il/knowledge/support-simulator.html"><meta property="og:title" content="יכול להיות שהארגון שלכם משאיר תמיכה ממשלתית על השולחן?"><meta property="og:description" content="בהירות ניהולית לעמותות - מרכז ידע חינמי מבית התצפית"><meta property="og:image" content="https://hatazpit.co.il/assets/og/support-simulator.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="he_IL"><meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="בדיקה קצרה המבוססת על נתוני תמיכות ממשלתיות אמיתיים לפי סעיף 3א.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,8 +24,9 @@
   gtag('js', new Date());
   gtag('config', 'G-41P626CNSQ');
 </script>
+<link rel="stylesheet" href="../knowledge-newlook.css?v=1">
 <style>
-/* טוקנים מהאתר החי (../styles.css) — מועתקים ידנית כדי לשמור עמוד עצמאי */
+/* טוקנים מהאתר החי (../styles.css) - מועתקים ידנית כדי לשמור עמוד עצמאי */
 :root{
   --bg:#0c211c; --bg-raised:#12332b; --bg-raised-2:#163d33;
   --ink:#eef4f1; --ink-soft:#a9c2ba; --line:rgba(255,255,255,0.10);
@@ -169,14 +170,93 @@ footer.site .wrap{padding:12px 24px;color:var(--ink-soft);font-size:.72rem;opaci
   .question-screen h2,.result-screen h2,.lead-screen h2,.thanks-screen h2{font-size:26px}
   .answer-option{min-height:64px}
 }
+
+/* עיצוב חדש (7.12.26): כרטיס בהיר כמו לוח הקריאה של המאמרים; הרקע סביבו נשאר כהה */
+body.new-look .simulator-shell{
+  --bg-raised:#f5efe0; --bg-raised-2:#fffaf0; --ink:#123a32; --ink-soft:#4a5e57;
+  --line:rgba(18,58,50,.16); --cream:#0c211c; --teal:#0c6e5e; --teal-light:#0c6e5e; --amber:#8a5a00;
+  box-shadow:0 16px 34px rgba(0,0,0,.4)}
+body.new-look .context-panel{background:rgba(18,58,50,.045)}
+body.new-look .primary-button{background:linear-gradient(135deg,#2fd6c0,#1cb6a1);color:#06231d}
+body.new-look .answer-option:hover{background:#fff;border-color:#1cb6a1}
+body.new-look .domain-option:hover{border-color:#1cb6a1}
+body.new-look .pill,body.new-look .result-kicker{background:rgba(28,182,161,.14);border-color:rgba(28,182,161,.4)}
+body.new-look .result-kicker.strong{color:#06231d;background:#2fd6c0;border-color:#2fd6c0}
+body.new-look .result-kicker.medium{color:#8a5a00;background:rgba(245,178,60,.18);border-color:rgba(138,90,0,.35)}
+body.new-look .result-kicker.open{color:#a8302d;background:rgba(239,100,97,.12);border-color:rgba(168,48,45,.35)}
+body.new-look .data-card{background:rgba(245,178,60,.14);border-color:rgba(138,90,0,.3);border-right-color:#c98a0f}
+body.new-look .reasons{background:rgba(28,182,161,.1);border-color:rgba(28,182,161,.35);border-right-color:#1cb6a1}
+body.new-look .disclosure{background:rgba(28,182,161,.12);border-color:rgba(28,182,161,.35)}
+body.new-look .disclosure strong{color:#0c6e5e}
+body.new-look .lead-screen input{background:#fff;color:#123a32}
+body.new-look .progress-track{background:rgba(18,58,50,.12)}
+body.new-look .metrics div{border-left-color:rgba(18,58,50,.14)}
+body.new-look .context-panel{gap:0}
+body.new-look .privacy-line{margin-top:24px;padding-top:16px;font-size:13px;line-height:1.6;align-items:flex-start}
+body.new-look .context-panel p{font-size:14px;margin-top:10px}
+@media(max-width:840px){body.new-look .context-panel{padding:24px 25px 26px}body.new-look .privacy-line{margin-top:16px;padding-top:14px}}
+/* סולם גופנים אחיד: כותרת > הסבר > אגף משני */
+body.new-look .context-panel strong{font-size:17px;line-height:1.4}
+body.new-look .context-panel p{font-size:14px;line-height:1.7}
+body.new-look .privacy-line{font-size:13px}
+body.new-look .context-label,body.new-look .question-eyebrow{font-size:12px}
+body.new-look .microcopy{font-size:13px;opacity:.85}
+@media(max-width:840px){
+ body.new-look .entry-screen h1{font-size:30px;line-height:1.18}
+ body.new-look .lead-copy{font-size:17px;line-height:1.65;margin:18px 0 26px}
+ body.new-look .question-screen h2,body.new-look .result-screen h2,body.new-look .lead-screen h2,body.new-look .thanks-screen h2{font-size:26px}
+ body.new-look .question-note,body.new-look .result-intro{font-size:16px}
+ body.new-look .context-panel strong{font-size:16px}
+ body.new-look .context-panel p{font-size:14px}
+}
+@media(max-width:520px){body.new-look .entry-screen h1{font-size:28px}}
+body.new-look{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+body.new-look .page{flex:1}
+body.new-look .nl-footer{margin-top:auto}
+/* הכרטיס ממלא את המסך: פחות ריק סביבו */
+body.new-look .page{display:flex;flex-direction:column}
+body.new-look .simulator-shell{flex:1;width:100%}
+@media(max-width:840px){
+ body.new-look .page{padding:0 10px}
+ body.new-look .simulator-shell{margin:12px auto 14px;grid-template-rows:1fr auto}
+ body.new-look .simulator-main{padding:30px 20px;align-items:center}
+ body.new-look .answer-option{min-height:78px;padding:16px 20px}
+ body.new-look .answer-option strong{font-size:16px}
+ body.new-look .options-list{gap:12px}
+}
+/* בלי אגף צדדי; הכרטיס בעמודה אחת */
+body.new-look .simulator-shell{grid-template-columns:1fr;max-width:820px}
+body.new-look .result-screen h2{margin-bottom:22px}
+body.new-look .share-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+body.new-look .share-row .secondary-button{margin-top:0;min-height:46px;font-size:14px}
+body.new-look .result-screen .restart-button{margin-top:18px}
+body.new-look .privacy-note{margin-top:6px}
+/* חץ עגול אחיד כמו בדף הבית */
+body.new-look .primary-button{display:inline-flex;align-items:center;justify-content:center;gap:12px}
+body.new-look .result-screen>.primary-button{display:flex}
+body.new-look .arrow-circle{width:30px;height:30px;display:inline-grid;place-items:center;border:1px solid currentColor;border-radius:50%;font-size:1.4rem;line-height:1;flex:0 0 auto}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
 </head>
-<body>
+<body class="new-look">
 
-<header class="site">
-  <div class="wrap nav-row">
-    <a class="brand" href="../index.html"><span class="mark"></span> <span>התצפית</span></a>
+<header class="nl-header">
+  <div class="nl-inner">
+    <div class="nl-brand-group">
+      <a class="nl-brand" href="/" aria-label="התצפית - דף הבית"><span class="nl-mark" aria-hidden="true"></span><span>התצפית</span></a>
+      <p class="nl-tagline">בהירות ניהולית לעמותות</p>
+    </div>
+    <nav class="nl-nav" aria-label="ניווט ראשי">
+      <a href="/diagnostics/assessment?flow=clarity">מסלול הבהירות</a>
+      <a href="/knowledge">ידע עם הקפה</a>
+    </nav>
+    <details class="nl-menu">
+      <summary aria-label="תפריט"><span></span><span></span><span></span></summary>
+      <div class="nl-menu-panel" role="navigation" aria-label="ניווט ראשי">
+        <a href="/diagnostics/assessment?flow=clarity">מסלול הבהירות</a>
+        <a href="/knowledge">ידע עם הקפה</a>
+      </div>
+    </details>
   </div>
 </header>
 
@@ -184,30 +264,36 @@ footer.site .wrap{padding:12px 24px;color:var(--ink-soft);font-size:.72rem;opaci
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <section class="simulator-shell" aria-live="polite">
     <div class="simulator-main" id="simulator-main"></div>
-    <aside class="context-panel">
-      <div><span class="context-label">על מה זה מבוסס?</span><strong>יותר מ־62 אלף רשומות תמיכה ממשלתיות</strong><p>תשלומי תמיכה אמיתיים מ-2005 עד היום. זה מראה מה קרה בעבר — לא תחזית, ולא הבטחה שתקבלו כסף.</p></div>
-      <div class="context-divider"></div>
-      <blockquote>"המטרה אינה לתת לכם ציון. המטרה היא לגלות אם יש סיבה טובה לבדוק."</blockquote>
-      <div class="privacy-line"><span>◌</span> התשובות נשארות בדפדפן במהלך המילוי.</div>
-    </aside>
   </section>
 </main>
 
-<footer class="site">
-  <div class="wrap"><span>© התצפית</span> <span><a href="../disclaimer.html">כתב ויתור</a></span></div>
+<footer class="nl-footer">
+  <div class="nl-footer-inner">
+    <span>© התצפית</span>
+    <nav class="nl-footer-nav" aria-label="ניווט תחתון">
+      <a href="/knowledge">ידע עם הקפה</a>
+      <a href="/about">אודות</a>
+      <a href="/contact">יצירת קשר</a>
+      <a href="/privacy">פרטיות</a>
+      <a href="/accessibility">נגישות</a>
+      <a href="/disclaimer">כתב ויתור</a>
+      <a href="/sitemap">מפת אתר</a>
+      <button type="button" data-cookie-settings>הגדרות עוגיות</button>
+    </nav>
+  </div>
 </footer>
 
 <script>
   const DOMAINS={
-    welfare:{label:'רווחה וסיוע',ministry:'משרד הרווחה',entities:680,payments:3603,median:136677,icon:'❤️'},
-    education:{label:'חינוך',ministry:'משרד החינוך',entities:584,payments:5507,median:280073,icon:'📖'},
-    torah:{label:'מוסדות תורניים',ministry:'אגף מוסדות תורניים',entities:1408,payments:14594,median:383175,icon:'✡️'},
-    culture:{label:'תרבות וספורט',ministry:'משרד התרבות והספורט',entities:2028,payments:20017,median:150064,icon:'🎭'},
-    settlement:{label:'קהילה והתיישבות',ministry:'משרד ההתיישבות',entities:388,payments:995,median:142070,icon:'🏘️'},
-    health:{label:'בריאות',ministry:'משרד הבריאות',entities:303,payments:952,median:54709,icon:'⚕️'},
-    aliyah:{label:'עלייה וקליטה',ministry:'משרד העלייה והקליטה',entities:312,payments:1276,median:39794,icon:'🧭'},
-    agriculture:{label:'חקלאות וביטחון מזון',ministry:'משרד החקלאות וביטחון המזון',entities:172,payments:384,median:178815,icon:'🌾'},
-    environment:{label:'סביבה וקיימות',ministry:'המשרד להגנת הסביבה',entities:88,payments:341,median:123930,icon:'💧'},
+    welfare:{label:'רווחה וסיוע',ministry:'משרד הרווחה',entities:693,payments:3677,median:134874,icon:'❤️'},
+    education:{label:'חינוך',ministry:'משרד החינוך',entities:599,payments:5638,median:277192,icon:'📖'},
+    torah:{label:'מוסדות תורניים',ministry:'אגף מוסדות תורניים',entities:1434,payments:14857,median:385698,icon:'✡️'},
+    culture:{label:'תרבות וספורט',ministry:'משרד התרבות והספורט',entities:2067,payments:20329,median:150372,icon:'🎭'},
+    settlement:{label:'קהילה והתיישבות',ministry:'משרד ההתיישבות',entities:391,payments:998,median:142060,icon:'🏘️'},
+    health:{label:'בריאות',ministry:'משרד הבריאות',entities:313,payments:978,median:54122,icon:'⚕️'},
+    aliyah:{label:'עלייה וקליטה',ministry:'משרד העלייה והקליטה',entities:317,payments:1292,median:39657,icon:'🧭'},
+    agriculture:{label:'חקלאות וביטחון מזון',ministry:'משרד החקלאות וביטחון המזון',entities:194,payments:674,median:190057,icon:'🌾'},
+    environment:{label:'סביבה וקיימות',ministry:'המשרד להגנת הסביבה',entities:134,payments:667,median:82382,icon:'💧'},
     other:{label:'תחום אחר',ministry:'משרדי הממשלה',icon:'…'}
   };
   const QUESTIONS=[
@@ -221,7 +307,7 @@ footer.site .wrap{padding:12px 24px;color:var(--ink-soft);font-size:.72rem;opaci
   ];
   const state={screen:'entry',step:0,answers:{},locked:false};
   const main=document.getElementById('simulator-main');
-  const contextPanel=document.querySelector('.context-panel');
+  const contextPanel=null;
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[c]));
   const num=n=>new Intl.NumberFormat('he-IL').format(n);
   const track=(name,params)=>{ try{ if(typeof gtag==='function') gtag('event',name,params||{}); }catch(e){} };
@@ -231,14 +317,15 @@ footer.site .wrap{padding:12px 24px;color:var(--ink-soft);font-size:.72rem;opaci
     const opt=q.options.find(o=>o[0]===value);
     return opt?opt[1]:value;
   }
-  function button(label,id,extra=''){return `<button class="primary-button" id="${id}">${label}${extra?` <span class="arrow">${extra}</span>`:''}</button>`}
+  function button(label,id,extra=''){return `<button class="primary-button" id="${id}">${label}${extra?` <span class="arrow-circle" aria-hidden="true">›</span>`:''}</button>`}
   function getResult(){const a=state.answers;let score=0;if(['2to4','5plus'].includes(a.tenure))score+=2;if(['never','unknown'].includes(a.history))score+=2;if(a.history==='applied')score+=1;if(['none','rarely'].includes(a.monitoring))score+=2;if(a.monitoring==='sometimes')score+=1;
-    if(a.history==='received'||a.monitoring==='professional')return{tone:'strong',kicker:'אתם כבר בתוך המשחק',title:'עכשיו כדאי לבדוק אם אתם ממקסמים את מה שכבר התחלתם',intro:'כבר יש לכם ניסיון עם תמיכות — זה יתרון. השאלה כאן היא לא אם להתחיל, אלא אם יש עוד מסלולים שלא בדקתם.'};
-    if(score>=5)return{tone:'strong',kicker:'יש כאן סימנים שכדאי לבדוק',title:'יכול להיות שאתם משאירים הזדמנות על השולחן',intro:'זו לא קביעת זכאות. אבל יש כאן כמה סימנים טובים ביחד — סוג הארגון, הוותק, ושאף אחד לא עוקב אצלכם באופן קבוע. שווה בדיקה ממוקדת.'};
+    if(a.history==='received'||a.monitoring==='professional')return{tone:'strong',kicker:'אתם כבר בתוך המשחק',title:'עכשיו כדאי לבדוק אם אתם ממקסמים את מה שכבר התחלתם',intro:'כבר יש לכם ניסיון עם תמיכות - זה יתרון. השאלה כאן היא לא אם להתחיל, אלא אם יש עוד מסלולים שלא בדקתם.'};
+    if(score>=5)return{tone:'strong',kicker:'יש כאן סימנים שכדאי לבדוק',title:'יכול להיות שאתם משאירים הזדמנות על השולחן',intro:'זו לא קביעת זכאות. אבל יש כאן כמה סימנים טובים ביחד - סוג הארגון, הוותק, ושאף אחד לא עוקב אצלכם באופן קבוע. שווה בדיקה ממוקדת.'};
     if(score>=3)return{tone:'medium',kicker:'שווה בדיקה ראשונית',title:'יש אצלכם כמה סימנים מעניינים',intro:'לא כל קול קורא יתאים לכם, אבל יש כאן מספיק כדי לבדוק במקום לנחש.'};
     return{tone:'open',kicker:'התמונה עדיין פתוחה',title:'אי אפשר לקבוע בלי בירור קצר נוסף',intro:'לא מצאנו כאן התאמה ברורה, אבל גם לא פסלנו כלום. לפעמים המסלול הנכון מסתתר בפרטים שלא שאלנו.'}}
   function roundRect(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath()}
   function wrapLines(ctx,text,maxWidth){const words=text.split(' ');const lines=[];let line='';for(const w of words){const test=line?line+' '+w:w;if(ctx.measureText(test).width>maxWidth&&line){lines.push(line);line=w}else line=test}if(line)lines.push(line);return lines}
+  const SHARE_TEXT='בדקתי אם עמותה כמו שלנו משאירה כסף על השולחן. שווה לבדוק גם אצלכם, בחינם:\nhttps://hatazpit.co.il/knowledge/support-simulator.html?utm_source=share&utm_medium=whatsapp\nשאלות? וואטסאפ: 050-383-3809';
   function downloadBlob(blob,filename){
     const url=URL.createObjectURL(blob);
     const link=document.createElement('a');
@@ -279,7 +366,7 @@ footer.site .wrap{padding:12px 24px;color:var(--ink-soft);font-size:.72rem;opaci
       ctx.strokeStyle='rgba(245,178,60,.3)';ctx.lineWidth=2;ctx.stroke();
       ctx.fillStyle='#f5efe0';ctx.font='700 30px Rubik, Segoe UI, sans-serif';
       ctx.fillText('מה קרה בתחום '+d.label+' בפועל?',R-40,y+56);
-      const cols=[['עמותות נתמכות',num(d.entities)],['תשלומי תמיכה',num(d.payments)],['חציון לתשלום','₪'+num(d.median)]];
+      const cols=[['עמותות נתמכות',num(d.entities)],['תשלומי תמיכה',num(d.payments)],['סכום תמיכה רגיל','₪'+num(d.median)]];
       const colW=(W-M*2-80)/3;
       cols.forEach((c,i)=>{
         const cx=R-40-i*colW;
@@ -301,12 +388,12 @@ footer.site .wrap{padding:12px 24px;color:var(--ink-soft);font-size:.72rem;opaci
     return new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
   }
   function render(){
-    if(state.screen==='entry')main.innerHTML=`<div class="entry-screen screen-enter"><h1>יכול להיות שהארגון שלכם משאיר תמיכה ממשלתית על השולחן?</h1><p class="lead-copy">ענו על שבע שאלות קצרות וקבלו תמונת מצב ראשונית — על בסיס נתוני תמיכות אמיתיים לפי סעיף 3א.</p>${button('בואו נבדוק','start','←')}<p class="microcopy">ללא התחייבות · אין צורך במסמכים · זו אינה בדיקת זכאות</p></div>`;
+    if(state.screen==='entry')main.innerHTML=`<div class="entry-screen screen-enter"><h1>יכול להיות שהארגון שלכם משאיר תמיכה ממשלתית על השולחן?</h1><p class="lead-copy">ענו על שבע שאלות קצרות וקבלו תמונת מצב ראשונית - על בסיס נתוני תמיכות אמיתיים לפי סעיף 3א.</p>${button('בואו נבדוק','start','←')}<p class="microcopy">ללא התחייבות · אין צורך במסמכים · זו אינה בדיקת זכאות</p><p class="microcopy privacy-note"><span aria-hidden="true">◌</span> התשובות נשארות בדפדפן במהלך המילוי.</p></div>`;
     if(state.screen==='question'){const q=QUESTIONS[state.step];let choices='';if(q.key==='domain'){choices=`<div class="domain-grid">${Object.entries(DOMAINS).map(([key,d])=>`<button class="domain-option" data-value="${key}"><span class="domain-icon">${esc(d.icon)}</span><span>${esc(d.label)}</span></button>`).join('')}</div>`}else{choices=`<div class="options-list">${q.options.map(o=>`<button class="answer-option" data-value="${o[0]}"><span><strong>${esc(o[1])}</strong>${o[2]?`<small>${esc(o[2])}</small>`:''}</span><span class="option-arrow">←</span></button>`).join('')}</div>`}main.innerHTML=`<div class="question-screen screen-enter"><div class="progress-row"><span>שאלה ${state.step+1} מתוך ${QUESTIONS.length}</span><div class="progress-track"><div class="progress-value" style="width:${((state.step+1)/QUESTIONS.length)*100}%"></div></div></div><span class="question-eyebrow">${esc(q.eyebrow)}</span><h2>${esc(q.title)}</h2>${q.note?`<p class="question-note">${esc(q.note)}</p>`:''}${choices}${state.step>0?'<button class="back-button" id="back">חזרה לשאלה הקודמת</button>':''}</div>`}
-    if(state.screen==='result'){const r=getResult(),a=state.answers,d=DOMAINS[a.domain]||DOMAINS.other;const data=d.entities?`<div class="data-card"><div class="data-card-head"><span>מה קרה בתחום ${esc(d.label)} בפועל?</span></div><div class="metrics"><div><strong>${num(d.entities)}</strong><span>עמותות נתמכות</span></div><div><strong>${num(d.payments)}</strong><span>תשלומי תמיכה</span></div><div><strong>₪${num(d.median)}</strong><span>חציון לתשלום</span></div></div><p>אלה תשלומים שכבר קרו בעבר, דרך ${esc(d.ministry)}. הם לא אומרים כלום על הזכאות שלכם או על הסכום שתקבלו.</p></div>`:`<div class="data-card no-data"><strong>התחום שלכם לא נכנס יפה לקופסה אחת — וזה דווקא סימן טוב לבדיקה אנושית.</strong><p>קולות קוראים רבים חוצים תחומים ומשרדים, ולכן סיווג כללי עלול לפספס הזדמנות רלוונטית.</p></div>`;let reasons=[];if(['2to4','5plus'].includes(a.tenure))reasons.push('יש לארגון ותק — סימן בסיס שחוזר במסלולים רבים.');if(['never','unknown'].includes(a.history))reasons.push('לא מיציתם עד היום את ערוץ התמיכות באופן ברור.');if(a.history==='received')reasons.push('כבר הוכחתם יכולת לעבוד מול מסלול ממשלתי — עכשיו אפשר לבדוק הרחבה.');if(a.history==='applied')reasons.push('ניסיון הגשה קודם יכול לעזור לזהות במהירות מה השתנה ומה חסר.');if(['none','rarely','sometimes'].includes(a.monitoring))reasons.push('אין אצלכם מעקב רציף, ולכן קל לפספס חלונות הגשה קצרים.');if(a.monitoring==='professional')reasons.push('כבר יש לכם מעקב מקצועי; בדיקה נוספת יכולה להתמקד במסלולים משלימים.');if(d.entities)reasons.push('המאגר מציג פעילות ממשלתית מוכחת בתחום שבחרתם.');if(a.compliance==='yes')reasons.push('יש לכם אישור ניהול תקין תקף — תנאי סף שכבר עברתם ברוב המסלולים.');const complianceWarning=a.compliance==='no'?`<div class="data-card no-data"><strong>שימו לב: אין לכם כרגע אישור ניהול תקין תקף.</strong><p>ברוב מסלולי התמיכה זהו תנאי סף. אפשר וכדאי להמשיך ולבדוק בכל זאת, אבל שווה לטפל בזה במקביל — <a href="orderly-management.html">כל מה שצריך לדעת על ניהול תקין</a>.</p></div>`:'';main.innerHTML=`<div class="result-screen screen-enter"><span class="result-kicker ${r.tone}">${esc(r.kicker)}</span><h2>${esc(r.title)}</h2><p class="result-intro">${esc(r.intro)}</p>${data}${complianceWarning}<div class="reasons"><h3>למה שווה לבדוק?</h3><ul>${reasons.map(x=>`<li><span>✓</span>${esc(x)}</li>`).join('')}</ul></div>${button('בדקו מה עשוי להתאים לנו','lead','←')}<button type="button" class="secondary-button" id="share-result">שיתוף התוצאה בוואטסאפ</button><button type="button" class="secondary-button" id="save-result">שמירת התמונה</button><button class="restart-button" id="reset">התחל מחדש</button></div>`;track('support_check_result_tier',{tier:r.tone})}
+    if(state.screen==='result'){const r=getResult(),a=state.answers,d=DOMAINS[a.domain]||DOMAINS.other;const data=d.entities?`<div class="data-card"><div class="data-card-head"><span>מה קרה בתחום ${esc(d.label)} בפועל?</span></div><div class="metrics"><div><strong>${num(d.entities)}</strong><span>עמותות נתמכות</span></div><div><strong>${num(d.payments)}</strong><span>תשלומי תמיכה</span></div><div><strong>₪${num(d.median)}</strong><span>סכום תמיכה רגיל</span></div></div><p>אלה תשלומים שכבר קרו בעבר, דרך ${esc(d.ministry)}. הם לא אומרים כלום על הזכאות שלכם או על הסכום שתקבלו. "סכום תמיכה רגיל" הוא הסכום שבאמצע: חצי מהתשלומים היו קטנים ממנו וחצי גדולים. מקור הנתונים: מאגר התמיכות הממשלתי לפי סעיף 3א, 2004–2026.</p></div>`:`<div class="data-card no-data"><strong>התחום שלכם לא נכנס יפה לקופסה אחת - וזה דווקא סימן טוב לבדיקה אנושית.</strong><p>קולות קוראים רבים חוצים תחומים ומשרדים, ולכן סיווג כללי עלול לפספס הזדמנות רלוונטית.</p></div>`;let reasons=[];if(['2to4','5plus'].includes(a.tenure))reasons.push('יש לארגון ותק - סימן בסיס שחוזר במסלולים רבים.');if(['never','unknown'].includes(a.history))reasons.push('לא מיציתם עד היום את ערוץ התמיכות באופן ברור.');if(a.history==='received')reasons.push('כבר הוכחתם יכולת לעבוד מול מסלול ממשלתי - עכשיו אפשר לבדוק הרחבה.');if(a.history==='applied')reasons.push('ניסיון הגשה קודם יכול לעזור לזהות במהירות מה השתנה ומה חסר.');if(['none','rarely','sometimes'].includes(a.monitoring))reasons.push('אין אצלכם מעקב רציף, ולכן קל לפספס חלונות הגשה קצרים.');if(a.monitoring==='professional')reasons.push('כבר יש לכם מעקב מקצועי; בדיקה נוספת יכולה להתמקד במסלולים משלימים.');if(d.entities)reasons.push('המאגר מציג פעילות ממשלתית מוכחת בתחום שבחרתם.');if(a.compliance==='yes')reasons.push('יש לכם אישור ניהול תקין תקף - תנאי סף שכבר עברתם ברוב המסלולים.');const complianceWarning=a.compliance==='no'?`<div class="data-card no-data"><strong>שימו לב: אין לכם כרגע אישור ניהול תקין תקף.</strong><p>ברוב מסלולי התמיכה זהו תנאי סף. אפשר וכדאי להמשיך ולבדוק בכל זאת, אבל שווה לטפל בזה במקביל - <a href="orderly-management.html">כל מה שצריך לדעת על ניהול תקין</a>.</p></div>`:'';main.innerHTML=`<div class="result-screen screen-enter"><h2>${esc(r.title)}</h2>${data}${complianceWarning}<div class="reasons"><h3>למה שווה לבדוק?</h3><ul>${reasons.map(x=>`<li><span>✓</span>${esc(x)}</li>`).join('')}</ul></div>${button('בדקו מה עשוי להתאים לנו','lead','←')}<div class="share-row"><button type="button" class="secondary-button" id="share-result">שיתוף בוואטסאפ</button><button type="button" class="secondary-button" id="save-result">שמירת תמונה</button></div><button class="restart-button" id="reset">התחל מחדש</button></div>`;track('support_check_result_tier',{tier:r.tone})}
     if(state.screen==='lead')main.innerHTML=`<div class="lead-screen screen-enter"><button class="close-button" id="close" aria-label="חזרה לתוצאה">×</button><span class="pill">השלב הבא</span><h2>השאירו פרטים ונבדוק אילו מסלולים מתאימים לארגון שלכם</h2><p class="microcopy">בלי הבטחות לפני שרואים את התמונה המלאה.</p><div class="disclosure"><strong>גילוי נאות:</strong> יש לנו שיתוף פעולה עסקי עם 'משאבים - גיוס מענקים לעמותות' ומגיע לכם לדעת את זה. יחד עם זאת, ההמלצה כאן מבוססת על ניסיון אמיתי בשטח.</div><p>בלחיצה על שלח הפנייה נשלחת אלינו ישירות.</p><form id="lead-form"><label>שם מלא<input required name="name" autocomplete="name"></label><label>שם הארגון<input required name="organization" autocomplete="organization"></label><label>טלפון<input required name="phone" type="tel" autocomplete="tel"></label><div style="position:absolute;left:-9999px;top:-9999px" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>${button('שלח בקשה','submit','←')}</form></div>`;
     if(state.screen==='thanks')main.innerHTML=`<div class="thanks-screen screen-enter"><div class="thanks-mark">✓</div><h2>קיבלנו, תודה!</h2><p>הפנייה נשלחה אלינו ישירות, ונחזור אליכם בהקדם.</p><p class="mail-fallback">אם לא נשמע מאיתנו תוך יום עסקים, אפשר גם לשלוח ידנית ל-<a href="${state.lastMailto||'mailto:hatazpit.office@gmail.com'}" id="mail-fallback-link">hatazpit.office@gmail.com</a><button type="button" class="copy-email-btn" id="copy-lead-email">העתק כתובת</button></p>${button('בדקו ארגון נוסף','reset')}</div>`;
-    contextPanel.classList.toggle('hide-on-mobile', state.screen==='question');
+    
     bind();
   }
   function bind(){
@@ -340,7 +427,7 @@ footer.site .wrap{padding:12px 24px;color:var(--ink-soft);font-size:.72rem;opaci
       ];
       const details=bodyLines.join('\n');
       const mailto='mailto:hatazpit.office@gmail.com'
-        +'?subject='+encodeURIComponent('בדיקת הזדמנות תמיכה — '+organization)
+        +'?subject='+encodeURIComponent('בדיקת הזדמנות תמיכה - '+organization)
         +'&body='+encodeURIComponent(details);
       track('support_check_lead_submitted',{tier:r.tone,domain:a.domain});
       state.lastMailto=mailto;
@@ -377,11 +464,13 @@ footer.site .wrap{padding:12px 24px;color:var(--ink-soft);font-size:.72rem;opaci
         if(!blob) throw new Error('no-blob');
         const file=new File([blob],'hatazpit-support-check.png',{type:'image/png'});
         if(navigator.canShare&&navigator.canShare({files:[file]})){
-          await navigator.share({files:[file],title:'התצפית — בדיקת הזדמנות תמיכה',text:r.title});
+          await navigator.share({files:[file],title:'התצפית - בדיקת הזדמנות תמיכה',text:SHARE_TEXT});
           track('support_check_result_shared',{method:'web-share'});
         }else{
           downloadBlob(blob,'hatazpit-support-check.png');
+          let copied=false;try{await navigator.clipboard.writeText(SHARE_TEXT);copied=true;}catch(_){}
           track('support_check_result_shared',{method:'download'});
+          if(copied){btn.textContent='התמונה ירדה והטקסט הועתק - הדביקו אותו בוואטסאפ';await new Promise(res=>setTimeout(res,3500));}
         }
       }catch(e){}
       btn.disabled=false;btn.textContent=original;
@@ -404,5 +493,5 @@ footer.site .wrap{padding:12px 24px;color:var(--ink-soft);font-size:.72rem;opaci
   }
   render();
 </script>
-</body>
+<style>.back-to-top{position:fixed;left:24px;bottom:24px;z-index:150;width:52px;height:52px;padding:0;border:0;border-radius:50%;background:var(--signal);color:var(--dark);cursor:pointer;box-shadow:0 10px 28px rgba(0,0,0,.35);transition:transform .18s ease,opacity .18s ease}.back-to-top:hover,.back-to-top:focus-visible{transform:translateY(-3px)}.back-to-top .arrow-circle{width:100%;height:100%;border:0;font-size:1.5rem;font-weight:700;transform:rotate(90deg)}.back-to-top[hidden]{display:none}@media(max-width:680px){.back-to-top{left:16px;bottom:16px;width:46px;height:46px}}@media(prefers-reduced-motion:reduce){.back-to-top{transition:none}}</style><button type="button" class="back-to-top" aria-label="חזרה לראש העמוד" hidden><span class="arrow-circle" aria-hidden="true">›</span></button><script>(function(){var b=document.querySelector('.back-to-top');if(!b)return;function u(){b.hidden=window.scrollY<=480}u();window.addEventListener('scroll',u,{passive:true});b.addEventListener('click',function(){var r=window.matchMedia('(prefers-reduced-motion: reduce)').matches,s=window.scrollY;if(r||s<4){window.scrollTo(0,0);return}var d=Math.min(1200,600+s*0.1),t0=performance.now();(function f(n){var p=Math.min(1,(n-t0)/d),e=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;window.scrollTo({top:Math.round(s*(1-e)),behavior:'instant'});if(p<1)requestAnimationFrame(f);else window.scrollTo({top:0,behavior:'instant'})})(t0)})})();</script><script src="/consent.js" defer></script></body>
 </html>
