@@ -67,6 +67,7 @@
       ".hz-consent button[data-accept]{background:#2fd6c0;border-color:#2fd6c0;color:#081915}" +
       "body.hz-consent-open .back-to-top{bottom:130px}" +
       "@media(max-width:680px){.hz-consent{flex-direction:column;align-items:stretch;text-align:center;bottom:10px;right:10px;left:10px}.hz-consent-actions{justify-content:center}body.hz-consent-open .back-to-top{bottom:190px}}" +
+      "@media print{.hz-consent{display:none!important}}" +
       "@media(prefers-reduced-motion:reduce){.hz-consent{transition:none}}";
     document.head.appendChild(st);
   }
