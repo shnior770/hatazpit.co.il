@@ -1,0 +1,1 @@
+function e(e,t){if(typeof window>`u`)return;let n=window.gtag;typeof n==`function`&&n(`event`,e,t)}export{e as t};
