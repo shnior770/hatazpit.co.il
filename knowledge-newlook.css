@@ -38,3 +38,21 @@ body.new-look{padding-top:82px}
  .nl-footer-inner{flex-direction:column;gap:8px;text-align:center}
  .nl-footer-nav{justify-content:center;gap:10px 18px}
 }
+
+/* פוטר בארבע עמודות (10.12.26): זהה לפוטר של דפי האפליקציה */
+.nl-footer.nl-sf{padding-block:52px 24px}
+.nl-sf-inner{width:min(calc(100% - 48px),1180px);margin-inline:auto;display:block;text-align:start}
+.nl-sf-grid{display:grid;grid-template-columns:1.4fr 1fr 1.3fr 1fr;gap:34px}
+.nl-sf-logo{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:1.5rem;color:#eef4f1;text-decoration:none}
+.nl-sf-mark{width:30px;height:30px;border-radius:9px;background:#0c211c;border:1px solid rgba(255,255,255,.18);display:inline-grid;place-items:center}
+.nl-sf-mark::after{content:"";width:12px;height:12px;border-radius:50%;background:#2fd6c0}
+.nl-sf-brand p{margin:10px 0 0;line-height:1.7;font-size:.95rem;max-width:270px;color:rgba(238,244,241,.72)}
+.nl-sf-col{display:block}
+.nl-sf-col h2{margin:0 0 10px;font-size:.85rem;color:#2fd6c0;letter-spacing:.02em;font-weight:700}
+.nl-sf-col a{display:block;color:rgba(238,244,241,.85);text-decoration:none;padding:6px 0;font-size:.95rem;line-height:1.5}
+.nl-sf-col a:hover,.nl-sf-col a:focus-visible{color:#fff;text-decoration:underline}
+.nl-sf-col a.nl-sf-more{color:#2fd6c0;font-weight:700;margin-top:4px}
+.nl-sf-bottom{padding-inline-end:70px;margin-top:30px;padding-top:16px;border-top:1px solid rgba(255,255,255,.18);display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+.nl-sf-copy{margin-inline-end:auto}
+.nl-sf-legal{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:flex-start}
+@media(max-width:760px){.nl-sf-grid{grid-template-columns:1fr 1fr;gap:26px 18px}.nl-sf-brand{grid-column:1/-1}.nl-footer.nl-sf{padding-top:36px}.nl-sf-copy{width:100%}.nl-sf-bottom{padding-inline-end:0}.nl-sf-col a,.nl-sf-legal a,.nl-sf-legal button{padding-block:8px}}
