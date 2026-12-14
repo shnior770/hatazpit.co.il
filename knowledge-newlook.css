@@ -56,3 +56,20 @@ body.new-look{padding-top:82px}
 .nl-sf-copy{margin-inline-end:auto}
 .nl-sf-legal{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:flex-start}
 @media(max-width:760px){.nl-sf-grid{grid-template-columns:1fr 1fr;gap:26px 18px}.nl-sf-brand{grid-column:1/-1}.nl-footer.nl-sf{padding-top:36px}.nl-sf-copy{width:100%}.nl-sf-bottom{padding-inline-end:0}.nl-sf-col a,.nl-sf-legal a,.nl-sf-legal button{padding-block:8px}}
+/* פוטר בנייד, בסגנון SaaS: כמו באפליקציה */
+@media(max-width:760px){
+.nl-footer.nl-sf{padding-block:34px 88px}
+.nl-sf-grid{grid-template-columns:1fr 1fr;gap:22px 16px}
+.nl-sf-col h2{margin:0 0 6px;font-size:.72rem;letter-spacing:.06em}
+.nl-sf-col a{padding:5px 0;font-size:.875rem;line-height:1.45;color:rgba(238,244,241,.74)}
+.nl-sf-col a.nl-sf-more{margin-top:2px;font-size:.84rem}
+.nl-sf-col:last-child{grid-column:1/-1}
+.nl-sf-bottom{flex-direction:column;align-items:flex-start;gap:12px;margin-top:22px;padding-top:16px;padding-inline-end:0}
+.nl-sf-legal{order:1;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;width:100%}
+.nl-sf-copy{order:2;width:100%;align-self:stretch;text-align:center;margin:0;font-size:.78rem;color:rgba(238,244,241,.5)}
+.nl-sf-legal a,.nl-sf-legal button{min-height:0;padding:6px 0;font-size:.8rem;line-height:1.4;color:rgba(238,244,241,.62);display:inline-block;text-align:start}
+}
+
+/* טלפונים צרים: כמו באפליקציה */
+@media(max-width:389px){.nl-tagline{display:none}}
+@media(max-width:760px){.nl-sf-col a,.nl-sf-legal a,.nl-sf-legal button{padding-block:10px}}

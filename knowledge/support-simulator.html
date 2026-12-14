@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>בדיקת הזדמנות תמיכה | התצפית</title><meta property="og:type" content="article"><link rel="canonical" href="https://hatazpit.co.il/knowledge/support-simulator.html">
+<title>בדיקת תמיכות | התצפית</title><meta property="og:type" content="article"><link rel="canonical" href="https://hatazpit.co.il/knowledge/support-simulator.html">
 <meta property="og:url" content="https://hatazpit.co.il/knowledge/support-simulator.html"><meta property="og:title" content="יכול להיות שהארגון שלכם משאיר תמיכה ממשלתית על השולחן?"><meta property="og:description" content="בהירות ניהולית לעמותות - מרכז ידע חינמי מבית התצפית"><meta property="og:image" content="https://hatazpit.co.il/assets/og/support-simulator.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="he_IL"><meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="בדיקה קצרה המבוססת על נתוני תמיכות ממשלתיות אמיתיים לפי סעיף 3א.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,7 +24,7 @@
   gtag('js', new Date());
   gtag('config', 'G-41P626CNSQ');
 </script>
-<link rel="stylesheet" href="../knowledge-newlook.css?v=2">
+<link rel="stylesheet" href="../knowledge-newlook.css?v=10">
 <style>
 /* טוקנים מהאתר החי (../styles.css) - מועתקים ידנית כדי לשמור עמוד עצמאי */
 :root{
@@ -66,7 +66,7 @@ header.site{background:var(--bg);border-bottom:1px solid var(--line)}
 
 .pill,.result-kicker{display:inline-flex;align-items:center;padding:6px 12px;margin-bottom:18px;border-radius:99px;background:rgba(47,214,192,.1);border:1px solid rgba(47,214,192,.25);color:var(--teal-light);font-size:12px;font-weight:800}
 .entry-screen h1{max-width:690px;margin:0;font-size:clamp(32px,4.2vw,54px);line-height:1.12;letter-spacing:-.03em;color:var(--cream)}
-.lead-copy{max-width:650px;margin:24px 0 30px;color:var(--ink-soft);font-size:19px;line-height:1.7}
+.lead-copy{max-width:650px;margin:24px 0 30px;color:var(--ink-soft);font-size:18px;line-height:1.7}
 .microcopy{color:var(--ink-soft);opacity:.75;font-size:12px;margin:15px 2px 0}
 
 .primary-button{min-height:52px;padding:14px 22px;border:0;border-radius:12px;background:linear-gradient(135deg,var(--teal),var(--teal-deep));color:#06231d;font-weight:800;cursor:pointer;box-shadow:0 10px 30px rgba(28,182,161,.15);transition:transform .16s ease,filter .16s ease}
@@ -227,7 +227,10 @@ body.new-look .simulator-shell{flex:1;width:100%}
 }
 /* בלי אגף צדדי; הכרטיס בעמודה אחת */
 body.new-look .simulator-shell{grid-template-columns:1fr;max-width:820px}
-body.new-look .result-screen h2{margin-bottom:22px}
+body.new-look .result-screen h2{margin-bottom:14px}
+body.new-look .result-kicker{display:inline-block;margin:0 0 14px;padding:5px 14px;border:1.5px solid currentColor;border-radius:999px;font-size:.9rem;font-weight:700}
+body.new-look .result-kicker.tone-strong{color:#0f7a6b}body.new-look .result-kicker.tone-medium{color:#9a6700}body.new-look .result-kicker.tone-open{color:#b3361f}
+body.new-look .result-intro{margin:0 0 24px;font-size:1.05rem;line-height:1.6;color:#3d524a}
 body.new-look .share-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
 body.new-look .share-row .secondary-button{margin-top:0;min-height:46px;font-size:14px}
 body.new-look .result-screen .restart-button{margin-top:18px}
@@ -237,6 +240,18 @@ body.new-look .primary-button{display:inline-flex;align-items:center;justify-con
 body.new-look .result-screen>.primary-button{display:flex}
 body.new-look .arrow-circle{width:30px;height:30px;display:inline-grid;place-items:center;border:1px solid currentColor;border-radius:50%;font-size:1.4rem;line-height:1;flex:0 0 auto}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+/* משפחת כלי גלגלי השיניים (14.12.26): אותו רוחב, כרטיס, כפתור וסרגל התקדמות כמו בארנונה, במפת האחריות ובבונים כיוון */
+body.new-look .simulator-shell{max-width:920px;border-radius:32px;background:#f3ecdc;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+body.new-look .simulator-main{padding:44px 48px}
+body.new-look .primary-button{background:#0f7a6b;color:#fff;border-radius:999px;min-height:50px;font-size:16px;font-weight:800;box-shadow:none}
+body.new-look .primary-button:hover{filter:none;background:#0b6a5c}
+body.new-look .progress-track{height:6px;border-radius:99px;background:rgba(18,58,50,.12)}
+body.new-look .progress-value{background:#0f7a6b;border-radius:99px}
+.tf-head{display:flex;align-items:center;gap:14px;margin:0 0 18px}
+.tf-head .tf-kick{margin:0;color:#0b6a5c;font-weight:700;font-size:14px;letter-spacing:.06em}
+.ta-badge{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(15,122,107,.1);border:1.5px solid rgba(15,122,107,.4)}
+.ta-badge svg{width:24px;height:24px}
+@media(max-width:840px){body.new-look .simulator-main{padding:26px 20px}}
 </style>
 </head>
 <body class="new-look">
@@ -249,12 +264,14 @@ body.new-look .arrow-circle{width:30px;height:30px;display:inline-grid;place-ite
     </div>
     <nav class="nl-nav" aria-label="ניווט ראשי">
       <a href="/diagnostics/assessment?flow=clarity">מסלול הבהירות</a>
+      <a href="/possible-more">גלגלי השיניים</a>
       <a href="/knowledge">ידע עם הקפה</a>
     </nav>
     <details class="nl-menu">
       <summary aria-label="תפריט"><span></span><span></span><span></span></summary>
       <div class="nl-menu-panel" role="navigation" aria-label="ניווט ראשי">
         <a href="/diagnostics/assessment?flow=clarity">מסלול הבהירות</a>
+        <a href="/possible-more">גלגלי השיניים</a>
         <a href="/knowledge">ידע עם הקפה</a>
       </div>
     </details>
@@ -279,8 +296,9 @@ body.new-look .arrow-circle{width:30px;height:30px;display:inline-grid;place-ite
         <h2>כלים</h2>
         <a href="/diagnostics/assessment?flow=clarity">מסלול הבהירות</a>
         <a href="/knowledge/support-simulator.html">בדיקת תמיכות</a>
-        <a href="/possible-more/arnona">ארנונה לעמותה</a>
+        <a href="/possible-more/arnona">בדיקת ארנונה</a>
         <a href="/possible-more/responsibility-map">מפת אחריות</a>
+        <a href="/possible-more/direction-builder">בונים כיוון</a>
         <a class="nl-sf-more" href="/possible-more">כל הכלים ›</a>
       </nav>
       <nav class="nl-sf-col" aria-label="ידע עם הקפה">
@@ -328,8 +346,8 @@ body.new-look .arrow-circle{width:30px;height:30px;display:inline-grid;place-ite
     {key:'tenure',eyebrow:'קצת על הפעילות',title:'כמה זמן הארגון פעיל?',note:'ותק משנה בהרבה מסלולים, אבל לא בכולם.',options:[['under2','פחות משנתיים'],['2to4','שנתיים עד ארבע'],['5plus','חמש שנים ומעלה']]},
     {key:'compliance',eyebrow:'סטטוס רגולטורי',title:'יש לכם אישור ניהול תקין תקף?',options:[['yes','כן, יש לנו אישור תקף'],['no','אין לנו כרגע']]},
     {key:'turnover',eyebrow:'קצת על ההיקף הכספי',title:'מה היקף המחזור הכספי השנתי של הארגון?',options:[['under500k','עד 500 אלף ₪'],['500kto8m','500 אלף עד 8 מיליון ₪'],['over8m','מעל 8 מיליון ₪']]},
-    {key:'domain',eyebrow:'איפה אתם פועלים?',title:'מהו תחום הפעילות המרכזי?',note:'בחרו את הכי קרוב. זו חלוקה כללית בלבד.'},
-    {key:'history',eyebrow:'ניסיון מול המדינה',title:'האם ביקשתם בעבר תמיכה מהמדינה?',options:[['received','כן, וגם קיבלנו תמיכה'],['applied','הגשנו, אך לא קיבלנו'],['never','מעולם לא הגשנו'],['unknown','לא יודע / לא הייתי מעורב']]},
+    {key:'domain',eyebrow:'איפה אתם פועלים?',title:'מהו תחום הפעילות המרכזי שלכם?',note:'בחרו תחום אחד.'},
+    {key:'history',eyebrow:'ניסיון מול המדינה',title:'האם הגשתם בעבר בקשה לתמיכה ממשלתית?',options:[['received','כן, וגם קיבלנו תמיכה'],['applied','הגשנו, אך לא קיבלנו'],['never','מעולם לא הגשנו'],['unknown','לא יודע / לא הייתי מעורב']]},
     {key:'monitoring',eyebrow:'השאלה האחרונה',title:'מי בודק עבורכם הזדמנויות חדשות?',options:[['professional','איש מקצוע עוקב עבורנו באופן שוטף'],['sometimes','בודקים מדי פעם, כששומעים על משהו'],['rarely','אין אצלנו מעקב מסודר'],['none','אף אחד לא בודק כרגע']]}
   ];
   const state={screen:'entry',step:0,answers:{},locked:false};
@@ -371,7 +389,7 @@ body.new-look .arrow-circle{width:30px;height:30px;display:inline-grid;place-ite
     ctx.fillStyle='#f5efe0';ctx.font='700 46px Rubik, Segoe UI, sans-serif';
     ctx.fillText('התצפית',R,120);
     ctx.fillStyle='#a9c2ba';ctx.font='400 28px Rubik, Segoe UI, sans-serif';
-    ctx.fillText('בדיקת הזדמנות תמיכה',R,164);
+    ctx.fillText('בדיקת תמיכות',R,164);
     const toneColors={strong:'#2fd6c0',medium:'#f5b23c',open:'#ef6461'};
     const toneColor=toneColors[r.tone]||'#2fd6c0';
     ctx.font='800 26px Rubik, Segoe UI, sans-serif';
@@ -411,13 +429,13 @@ body.new-look .arrow-circle{width:30px;height:30px;display:inline-grid;place-ite
     ctx.fillStyle='#8be8db';ctx.font='700 30px Rubik, Segoe UI, sans-serif';
     ctx.fillText('hatazpit.co.il',R,H-80);
     ctx.fillStyle='#a9c2ba';ctx.font='400 22px Rubik, Segoe UI, sans-serif';
-    ctx.fillText('בדקו גם אתם: בדיקת הזדמנות תמיכה, בחינם',R,H-44);
+    ctx.fillText('בדקו גם אתם: בדיקת תמיכות, בחינם',R,H-44);
     return new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
   }
   function render(){
-    if(state.screen==='entry')main.innerHTML=`<div class="entry-screen screen-enter"><h1>יכול להיות שהארגון שלכם משאיר תמיכה ממשלתית על השולחן?</h1><p class="lead-copy">ענו על שבע שאלות קצרות וקבלו תמונת מצב ראשונית - על בסיס נתוני תמיכות אמיתיים לפי סעיף 3א.</p>${button('בואו נבדוק','start','←')}<p class="microcopy">ללא התחייבות · אין צורך במסמכים · זו אינה בדיקת זכאות</p><p class="microcopy privacy-note"><span aria-hidden="true">◌</span> התשובות נשארות בדפדפן במהלך המילוי.</p></div>`;
+    if(state.screen==='entry')main.innerHTML=`<div class="entry-screen screen-enter"><div class="tf-head"><span class="ta-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#0f7a6b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-8M12 20V5M19 20v-5"/></svg></span><p class="tf-kick">בדיקת תמיכות</p></div><h1>יכול להיות שהארגון שלכם משאיר תמיכה ממשלתית על השולחן?</h1><p class="lead-copy">ענו על שבע שאלות קצרות וקבלו תמונת מצב ראשונית - על בסיס נתוני תמיכות אמיתיים לפי סעיף 3א.</p>${button('בואו נבדוק','start','←')}<p class="microcopy">ללא התחייבות · אין צורך במסמכים · זו אינה בדיקת זכאות</p><p class="microcopy privacy-note"><span aria-hidden="true">◌</span> התשובות נשארות בדפדפן במהלך המילוי.</p></div>`;
     if(state.screen==='question'){const q=QUESTIONS[state.step];let choices='';if(q.key==='domain'){choices=`<div class="domain-grid">${Object.entries(DOMAINS).map(([key,d])=>`<button class="domain-option" data-value="${key}"><span class="domain-icon">${esc(d.icon)}</span><span>${esc(d.label)}</span></button>`).join('')}</div>`}else{choices=`<div class="options-list">${q.options.map(o=>`<button class="answer-option" data-value="${o[0]}"><span><strong>${esc(o[1])}</strong>${o[2]?`<small>${esc(o[2])}</small>`:''}</span><span class="option-arrow">←</span></button>`).join('')}</div>`}main.innerHTML=`<div class="question-screen screen-enter"><div class="progress-row"><span>שאלה ${state.step+1} מתוך ${QUESTIONS.length}</span><div class="progress-track"><div class="progress-value" style="width:${((state.step+1)/QUESTIONS.length)*100}%"></div></div></div><span class="question-eyebrow">${esc(q.eyebrow)}</span><h2>${esc(q.title)}</h2>${q.note?`<p class="question-note">${esc(q.note)}</p>`:''}${choices}${state.step>0?'<button class="back-button" id="back">חזרה לשאלה הקודמת</button>':''}</div>`}
-    if(state.screen==='result'){const r=getResult(),a=state.answers,d=DOMAINS[a.domain]||DOMAINS.other;const data=d.entities?`<div class="data-card"><div class="data-card-head"><span>מה קרה בתחום ${esc(d.label)} בפועל?</span></div><div class="metrics"><div><strong>${num(d.entities)}</strong><span>גופים נתמכים</span></div><div><strong>${num(d.payments)}</strong><span>תשלומי תמיכה</span></div><div><strong>₪${num(d.median)}</strong><span>סכום תמיכה רגיל</span></div></div><p>אלה תשלומים שכבר קרו בעבר, דרך ${esc(d.ministry)}. הם לא אומרים כלום על הזכאות שלכם או על הסכום שתקבלו. "סכום תמיכה רגיל" הוא הסכום שבאמצע: חצי מהתשלומים היו קטנים ממנו וחצי גדולים. מקור הנתונים: מאגר התמיכות הממשלתי לפי סעיף 3א, 2004 עד 2026.</p></div>`:`<div class="data-card no-data"><strong>התחום שלכם לא נכנס יפה לקופסה אחת - וזה דווקא סימן טוב לבדיקה אנושית.</strong><p>קולות קוראים רבים חוצים תחומים ומשרדים, ולכן סיווג כללי עלול לפספס הזדמנות רלוונטית.</p></div>`;let reasons=[];if(['2to4','5plus'].includes(a.tenure))reasons.push('יש לארגון ותק - סימן בסיס שחוזר במסלולים רבים.');if(['never','unknown'].includes(a.history))reasons.push('לא מיציתם עד היום את ערוץ התמיכות באופן ברור.');if(a.history==='received')reasons.push('כבר הוכחתם יכולת לעבוד מול מסלול ממשלתי - עכשיו אפשר לבדוק הרחבה.');if(a.history==='applied')reasons.push('ניסיון הגשה קודם יכול לעזור לזהות במהירות מה השתנה ומה חסר.');if(['none','rarely','sometimes'].includes(a.monitoring))reasons.push('אין אצלכם מעקב רציף, ולכן קל לפספס חלונות הגשה קצרים.');if(a.monitoring==='professional')reasons.push('כבר יש לכם מעקב מקצועי; בדיקה נוספת יכולה להתמקד במסלולים משלימים.');if(d.entities)reasons.push('המאגר מציג פעילות ממשלתית מוכחת בתחום שבחרתם.');if(a.compliance==='yes')reasons.push('יש לכם אישור ניהול תקין תקף - תנאי סף שכבר עברתם ברוב המסלולים.');const complianceWarning=a.compliance==='no'?`<div class="data-card no-data"><strong>שימו לב: אין לכם כרגע אישור ניהול תקין תקף.</strong><p>ברוב מסלולי התמיכה זהו תנאי סף. אפשר וכדאי להמשיך ולבדוק בכל זאת, אבל שווה לטפל בזה במקביל - <a href="orderly-management.html">כל מה שצריך לדעת על ניהול תקין</a>.</p></div>`:'';main.innerHTML=`<div class="result-screen screen-enter"><h2>${esc(r.title)}</h2>${data}${complianceWarning}<div class="reasons"><h3>למה שווה לבדוק?</h3><ul>${reasons.map(x=>`<li><span>✓</span>${esc(x)}</li>`).join('')}</ul></div>${button('בדקו מה עשוי להתאים לנו','lead','←')}<div class="share-row"><button type="button" class="secondary-button" id="share-result">שיתוף בוואטסאפ</button><button type="button" class="secondary-button" id="save-result">שמירת תמונה</button></div><p class="cross-link">עוד דבר לבדוק: האם אפשר להפחית את הארנונה של הארגון. <a href="/possible-more/arnona">לבדיקת הארנונה ›</a></p><button class="restart-button" id="reset">התחל מחדש</button></div>`;track('support_check_result_tier',{tier:r.tone})}
+    if(state.screen==='result'){const r=getResult(),a=state.answers,d=DOMAINS[a.domain]||DOMAINS.other;const data=d.entities?`<div class="data-card"><div class="data-card-head"><span>מה קרה בתחום ${esc(d.label)} בפועל?</span></div><div class="metrics"><div><strong>${num(d.entities)}</strong><span>גופים נתמכים</span></div><div><strong>${num(d.payments)}</strong><span>תשלומי תמיכה</span></div><div><strong>₪${num(d.median)}</strong><span>סכום תמיכה רגיל</span></div></div><p>אלה תשלומים שכבר קרו בעבר, דרך ${esc(d.ministry)}. הם לא אומרים כלום על הזכאות שלכם או על הסכום שתקבלו. "סכום תמיכה רגיל" הוא הסכום שבאמצע: חצי מהתשלומים היו קטנים ממנו וחצי גדולים. מקור הנתונים: מאגר התמיכות הממשלתי לפי סעיף 3א, 2004 עד 2026.</p></div>`:`<div class="data-card no-data"><strong>התחום שלכם לא נכנס יפה לקופסה אחת - וזה דווקא סימן טוב לבדיקה אנושית.</strong><p>קולות קוראים רבים חוצים תחומים ומשרדים, ולכן סיווג כללי עלול לפספס הזדמנות רלוונטית.</p></div>`;let reasons=[];if(['2to4','5plus'].includes(a.tenure))reasons.push('יש לארגון ותק - סימן בסיס שחוזר במסלולים רבים.');if(['never','unknown'].includes(a.history))reasons.push('לא מיציתם עד היום את ערוץ התמיכות באופן ברור.');if(a.history==='received')reasons.push('כבר הוכחתם יכולת לעבוד מול מסלול ממשלתי - עכשיו אפשר לבדוק הרחבה.');if(a.history==='applied')reasons.push('ניסיון הגשה קודם יכול לעזור לזהות במהירות מה השתנה ומה חסר.');if(['none','rarely','sometimes'].includes(a.monitoring))reasons.push('אין אצלכם מעקב רציף, ולכן קל לפספס חלונות הגשה קצרים.');if(a.monitoring==='professional')reasons.push('כבר יש לכם מעקב מקצועי; בדיקה נוספת יכולה להתמקד במסלולים משלימים.');if(d.entities)reasons.push('המאגר מציג פעילות ממשלתית מוכחת בתחום שבחרתם.');if(a.compliance==='yes')reasons.push('יש לכם אישור ניהול תקין תקף - תנאי סף שכבר עברתם ברוב המסלולים.');const complianceWarning=a.compliance==='no'?`<div class="data-card no-data"><strong>שימו לב: אין לכם כרגע אישור ניהול תקין תקף.</strong><p>ברוב מסלולי התמיכה זהו תנאי סף. אפשר וכדאי להמשיך ולבדוק בכל זאת, אבל שווה לטפל בזה במקביל - <a href="orderly-management.html">כל מה שצריך לדעת על ניהול תקין</a>.</p></div>`:'';main.innerHTML=`<div class="result-screen screen-enter"><p class="result-kicker tone-${r.tone}">${esc(r.kicker)}</p><h2>${esc(r.title)}</h2><p class="result-intro">${esc(r.intro)}</p>${data}${complianceWarning}<div class="reasons"><h3>למה שווה לבדוק?</h3><ul>${reasons.map(x=>`<li><span>✓</span>${esc(x)}</li>`).join('')}</ul></div>${button('בדקו מה עשוי להתאים לנו','lead','←')}<div class="share-row"><button type="button" class="secondary-button" id="share-result">שיתוף בוואטסאפ</button><button type="button" class="secondary-button" id="save-result">שמירת תמונה</button></div><p class="cross-link">עוד דבר לבדוק: האם אפשר להפחית את הארנונה של הארגון. <a href="/possible-more/arnona">לבדיקת הארנונה ›</a></p><button class="restart-button" id="reset">התחל מחדש</button></div>`;track('support_check_result_tier',{tier:r.tone})}
     if(state.screen==='lead')main.innerHTML=`<div class="lead-screen screen-enter"><button class="close-button" id="close" aria-label="חזרה לתוצאה">×</button><span class="pill">השלב הבא</span><h2>השאירו פרטים ואחזור אליכם לשיחת היכרות קצרה</h2><p class="microcopy">בשיחה נבין מה הארגון שלכם צריך, ואם יש מי שיכול לעזור, אחבר אתכם. בלי הבטחות לפני שרואים את התמונה המלאה.</p><div class="disclosure"><strong>גילוי נאות:</strong> יש לי שיתוף פעולה עסקי עם 'משאבים - גיוס מענקים לעמותות'. אם יתאים לחבר אתכם אליהם, אגיד לכם את זה מראש.</div><p>בלחיצה על שלח הפנייה נשלחת אליי ישירות.</p><form id="lead-form"><label>שם מלא<input required name="name" autocomplete="name"></label><label>שם הארגון<input required name="organization" autocomplete="organization"></label><label>טלפון<input required name="phone" type="tel" autocomplete="tel"></label><div style="position:absolute;left:-9999px;top:-9999px" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>${button('שלח בקשה','submit','←')}</form></div>`;
     if(state.screen==='thanks')main.innerHTML=`<div class="thanks-screen screen-enter"><div class="thanks-mark">✓</div><h2>קיבלתי, תודה!</h2><p>הפנייה נשלחה אליי ישירות, ואחזור אליכם בהקדם.</p><p class="mail-fallback">אם לא אחזור אליכם תוך יום עסקים, אפשר גם לשלוח ידנית ל-<a href="${state.lastMailto||'mailto:hatazpit.office@gmail.com'}" id="mail-fallback-link">hatazpit.office@gmail.com</a><button type="button" class="copy-email-btn" id="copy-lead-email">העתק כתובת</button></p>${button('בדקו ארגון נוסף','reset')}</div>`;
     
@@ -450,17 +468,17 @@ body.new-look .arrow-circle{width:30px;height:30px;display:inline-grid;place-ite
         'מעקב אחרי הזדמנויות: '+answerLabel('monitoring',a.monitoring),
         'רמת ההתאמה (פנימי): '+r.kicker,
         '',
-        'הגיע מ"בדיקת הזדמנות תמיכה" באתר התצפית'
+        'הגיע מ"בדיקת תמיכות" באתר התצפית'
       ];
       const details=bodyLines.join('\n');
       const mailto='mailto:hatazpit.office@gmail.com'
-        +'?subject='+encodeURIComponent('בדיקת הזדמנות תמיכה - '+organization)
+        +'?subject='+encodeURIComponent('בדיקת תמיכות - '+organization)
         +'&body='+encodeURIComponent(details);
       track('support_check_lead_submitted',{tier:r.tone,domain:a.domain});
       state.lastMailto=mailto;
       const gfd=new FormData();
       gfd.append('formType','simulator');
-      gfd.append('simulatorName','בדיקת הזדמנות תמיכה');
+      gfd.append('simulatorName','בדיקת תמיכות');
       gfd.append('name',name);
       gfd.append('organization',organization);
       gfd.append('phone',phone);
@@ -491,7 +509,7 @@ body.new-look .arrow-circle{width:30px;height:30px;display:inline-grid;place-ite
         if(!blob) throw new Error('no-blob');
         const file=new File([blob],'hatazpit-support-check.png',{type:'image/png'});
         if(navigator.canShare&&navigator.canShare({files:[file]})){
-          await navigator.share({files:[file],title:'התצפית - בדיקת הזדמנות תמיכה',text:SHARE_TEXT});
+          await navigator.share({files:[file],title:'התצפית - בדיקת תמיכות',text:SHARE_TEXT});
           track('support_check_result_shared',{method:'web-share'});
         }else{
           downloadBlob(blob,'hatazpit-support-check.png');

@@ -22,7 +22,15 @@
     try { localStorage.setItem(KEY, v); } catch (e) {}
   }
 
+  // פיתוח מקומי (localhost או כתובת ברשת הפנימית): לא טוענים GA, כדי שבדיקות לא יזהמו את הנתונים.
+  function isLocalDev() {
+    var h = location.hostname;
+    return h === "localhost" || h === "127.0.0.1" || h === "[::1]" || /\.local$/.test(h) ||
+      /^(10\.|192\.168\.|172\.(1[6-9]|2[0-9]|3[01])\.)/.test(h);
+  }
+
   function loadGA() {
+    if (isLocalDev()) return;
     window["ga-disable-" + GA_ID] = false;
     if (gaLoaded) return;
     gaLoaded = true;
