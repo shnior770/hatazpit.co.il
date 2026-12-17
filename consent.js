@@ -128,6 +128,22 @@
     }
   });
 
+  // לחיצות במאמרים (17.12.26): אלמנט עם data-track שולח article_cta_click עם שם המאמר והכפתור, בלי תוכן אישי.
+  // נשלח רק אם GA נטען (כלומר אחרי הסכמה).
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    while (t && t !== document) {
+      if (t.getAttribute && t.getAttribute("data-track")) {
+        if (typeof window.gtag === "function" && !window["ga-disable-" + GA_ID]) {
+          var m = location.pathname.match(/\/knowledge\/([^\/]+?)(?:\.html)?$/);
+          window.gtag("event", "article_cta_click", { article: m ? m[1] : location.pathname, cta: t.getAttribute("data-track"), transport_type: "beacon" });
+        }
+        return;
+      }
+      t = t.parentNode;
+    }
+  });
+
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
 })();
