@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hatazpit.co.il/about.html</loc></url>
-  <url><loc>https://hatazpit.co.il/accessibility.html</loc></url>
-  <url><loc>https://hatazpit.co.il/contact.html</loc></url>
-  <url><loc>https://hatazpit.co.il/diagnostics/assessment.html</loc></url>
-  <url><loc>https://hatazpit.co.il/disclaimer.html</loc></url>
   <url><loc>https://hatazpit.co.il/</loc></url>
-  <url><loc>https://hatazpit.co.il/knowledge.html</loc></url>
+  <url><loc>https://hatazpit.co.il/about</loc></url>
+  <url><loc>https://hatazpit.co.il/accessibility</loc></url>
+  <url><loc>https://hatazpit.co.il/contact</loc></url>
+  <url><loc>https://hatazpit.co.il/diagnostics/assessment</loc></url>
+  <url><loc>https://hatazpit.co.il/disclaimer</loc></url>
+  <url><loc>https://hatazpit.co.il/knowledge</loc></url>
   <url><loc>https://hatazpit.co.il/knowledge/annual-budget.html</loc></url>
   <url><loc>https://hatazpit.co.il/knowledge/company-volunteer-day.html</loc></url>
   <url><loc>https://hatazpit.co.il/knowledge/donation-system-experience.html</loc></url>
@@ -19,10 +19,10 @@
   <url><loc>https://hatazpit.co.il/knowledge/transparency-reporting.html</loc></url>
   <url><loc>https://hatazpit.co.il/knowledge/volunteers.html</loc></url>
   <url><loc>https://hatazpit.co.il/knowledge/work-plan.html</loc></url>
-  <url><loc>https://hatazpit.co.il/possible-more.html</loc></url>
-  <url><loc>https://hatazpit.co.il/possible-more/arnona.html</loc></url>
-  <url><loc>https://hatazpit.co.il/possible-more/direction-builder.html</loc></url>
-  <url><loc>https://hatazpit.co.il/possible-more/responsibility-map.html</loc></url>
-  <url><loc>https://hatazpit.co.il/privacy.html</loc></url>
-  <url><loc>https://hatazpit.co.il/sitemap.html</loc></url>
+  <url><loc>https://hatazpit.co.il/possible-more</loc></url>
+  <url><loc>https://hatazpit.co.il/possible-more/arnona</loc></url>
+  <url><loc>https://hatazpit.co.il/possible-more/direction-builder</loc></url>
+  <url><loc>https://hatazpit.co.il/possible-more/responsibility-map</loc></url>
+  <url><loc>https://hatazpit.co.il/privacy</loc></url>
+  <url><loc>https://hatazpit.co.il/sitemap</loc></url>
 </urlset>
