@@ -65,3 +65,17 @@ body.new-look .nl-footer{margin-top:80px}
 .article-closing p{color:#8be8db}
 .article-closing a{border-color:rgba(238,244,241,.5);color:#eef4f1}
 .article-closing a:hover{background:rgba(238,244,241,.08)}
+
+/* מאמר "ניהול תקין": רכיב תחנות ורשימת מקורות (22.12.26) */
+ol.stations{list-style:none;counter-reset:st -1;margin:22px 0 28px;padding:0;position:relative}
+ol.stations>li{counter-increment:st;position:relative;padding:0 62px 26px 0;margin:0;border:0}
+ol.stations>li::before{content:counter(st);position:absolute;right:0;top:0;width:44px;height:44px;border-radius:50%;background:#0c8f7c;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.1rem;box-shadow:0 0 0 5px rgba(12,143,124,.14)}
+ol.stations>li::after{content:"";position:absolute;right:21px;top:48px;bottom:4px;width:2px;background:linear-gradient(#0c8f7c,rgba(12,143,124,.15))}
+ol.stations>li:last-child::after{display:none}
+ol.stations h3{margin:2px 0 6px;color:#123a32;font-size:1.12rem;line-height:1.35}
+ol.stations p{margin:0 0 8px}
+ol.stations .station-note{background:rgba(12,143,124,.08);border-right:3px solid #0c8f7c;padding:9px 12px;border-radius:6px;font-size:.96em}
+.sources{margin:28px 0 8px;padding:14px 16px;border:1px solid rgba(18,58,50,.18);border-radius:10px;background:rgba(18,58,50,.03);font-size:.94em}
+.sources-title{font-weight:700;color:#123a32;margin:0 0 6px}
+.sources ul{margin:0 0 8px;padding-right:1.1em}
+.sources-date{margin:0;color:#4a5b56;font-size:.92em}
