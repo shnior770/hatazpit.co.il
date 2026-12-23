@@ -125,9 +125,22 @@ header.site{background:var(--bg);border-bottom:1px solid var(--line)}
 .secondary-button:disabled{opacity:.6;cursor:default}
 .lead-screen{position:relative}
 .close-button{position:absolute;left:0;top:-12px;width:38px;height:38px;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--ink-soft);font-size:25px;cursor:pointer}
-.lead-screen form{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:24px}
-.lead-screen label{display:grid;gap:7px;color:var(--ink-soft);font-size:12px;font-weight:700}
-.lead-screen label:first-child{grid-column:1/-1}
+.lead-screen form{display:grid;grid-template-columns:1fr;align-items:end;gap:16px;margin-top:24px}
+.lead-screen label{position:relative}
+.lead-screen .lookup{position:absolute;top:-2px;left:0;display:inline-flex;align-items:center;gap:5px;padding:2px 10px;border:1px solid #0f7a6b;border-radius:999px;font-size:.78rem;font-weight:600;color:#0f7a6b;text-decoration:none;white-space:nowrap;background:transparent}
+.lead-screen .lookup:hover{background:rgba(15,122,107,.08)}
+@media(min-width:841px){
+.lead-screen h2,.lead-screen>p{text-align:center;margin-inline:auto}.lead-screen>p{max-width:820px}.lead-screen .disclosure{text-align:right}
+.lead-screen form{grid-template-columns:repeat(6,minmax(0,1fr));gap:18px 20px;margin-top:28px}
+.lead-screen .f-name,.lead-screen .f-phone,.lead-screen .f-email{grid-column:span 2}.lead-screen .f-org,.lead-screen .f-amuta{grid-column:span 3}
+.lead-screen .f-amuta .lookup{top:auto;bottom:9px;left:10px}.lead-screen .f-amuta input{padding-left:150px}
+.lead-screen form .primary-button{grid-column:1/-1;justify-self:center;width:auto;min-width:230px;margin-top:8px}
+}
+.lead-screen input{font-size:16px;min-height:44px;padding:9px 12px}
+.lead-screen form .primary-button{margin-top:6px}
+
+.lead-screen label{display:grid;gap:7px;color:var(--ink-soft);font-size:14px;font-weight:700}
+
 .lead-screen input{width:100%;min-height:48px;padding:10px 13px;border:1px solid var(--line);border-radius:11px;background:var(--bg-raised-2);color:var(--ink);outline:none;font-family:inherit}
 .lead-screen input:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(47,214,192,.08)}
 .lead-screen form .primary-button{grid-column:1/-1;margin-top:4px}
@@ -166,8 +179,6 @@ footer.site .wrap{padding:12px 24px;color:var(--ink-soft);font-size:.72rem;opaci
   .metrics{grid-template-columns:1fr 1fr}
   .metrics div{border-left:0;border-bottom:1px solid rgba(255,255,255,.08);padding:8px 0}
   .metrics div:last-child{grid-column:1/-1}
-  .lead-screen form{grid-template-columns:1fr}
-  .lead-screen label,.lead-screen label:first-child,.lead-screen form .primary-button{grid-column:1}
   .question-screen h2,.result-screen h2,.lead-screen h2,.thanks-screen h2{font-size:26px}
   .answer-option{min-height:64px}
 }
@@ -434,7 +445,7 @@ body.new-look .progress-value{background:#0f7a6b;border-radius:99px}
     if(state.screen==='entry')main.innerHTML=`<div class="entry-screen screen-enter"><div class="tf-head"><span class="ta-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#0f7a6b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-8M12 20V5M19 20v-5"/></svg></span><p class="tf-kick">בדיקת תמיכות ממשלתיות</p></div><h1>יכול להיות שהארגון שלכם משאיר תמיכה ממשלתית על השולחן?</h1><p class="lead-copy">ענו על שבע שאלות קצרות וקבלו תמונת מצב ראשונית - על בסיס נתוני תמיכות אמיתיים לפי סעיף 3א.</p>${button('בואו נבדוק','start','←')}<p class="microcopy">ללא התחייבות · אין צורך במסמכים · זו אינה בדיקת זכאות</p><p class="microcopy privacy-note"><span aria-hidden="true">◌</span> התשובות נשארות בדפדפן במהלך המילוי.</p></div>`;
     if(state.screen==='question'){const q=QUESTIONS[state.step];let choices='';if(q.key==='domain'){choices=`<div class="domain-grid">${Object.entries(DOMAINS).map(([key,d])=>`<button class="domain-option" data-value="${key}"><span class="domain-icon">${esc(d.icon)}</span><span>${esc(d.label)}</span></button>`).join('')}</div>`}else{choices=`<div class="options-list">${q.options.map(o=>`<button class="answer-option" data-value="${o[0]}"><span><strong>${esc(o[1])}</strong>${o[2]?`<small>${esc(o[2])}</small>`:''}</span><span class="option-arrow">←</span></button>`).join('')}</div>`}main.innerHTML=`<div class="question-screen screen-enter"><div class="progress-row"><span>שאלה ${state.step+1} מתוך ${QUESTIONS.length}</span><div class="progress-track"><div class="progress-value" style="width:${((state.step+1)/QUESTIONS.length)*100}%"></div></div></div><span class="question-eyebrow">${esc(q.eyebrow)}</span><h2>${esc(q.title)}</h2>${q.note?`<p class="question-note">${esc(q.note)}</p>`:''}${choices}${state.step>0?'<button class="back-button" id="back">חזרה לשאלה הקודמת</button>':''}</div>`}
     if(state.screen==='result'){const r=getResult(),a=state.answers,d=DOMAINS[a.domain]||DOMAINS.other;const data=d.entities?`<div class="data-card"><div class="data-card-head"><span>מה קרה בתחום ${esc(d.label)} בפועל?</span></div><div class="metrics"><div><strong>${num(d.entities)}</strong><span>גופים נתמכים</span></div><div><strong>${num(d.payments)}</strong><span>תשלומי תמיכה</span></div><div><strong>₪${num(d.median)}</strong><span>סכום תמיכה רגיל</span></div></div><p>אלה תשלומים שכבר קרו בעבר, דרך ${esc(d.ministry)}. הם לא אומרים כלום על הזכאות שלכם או על הסכום שתקבלו. "סכום תמיכה רגיל" הוא הסכום שבאמצע: חצי מהתשלומים היו קטנים ממנו וחצי גדולים. מקור הנתונים: מאגר התמיכות הממשלתי לפי סעיף 3א, 2004 עד 2026.</p></div>`:`<div class="data-card no-data"><strong>התחום שלכם לא נכנס יפה לקופסה אחת - וזה דווקא סימן טוב לבדיקה אנושית.</strong><p>קולות קוראים רבים חוצים תחומים ומשרדים, ולכן סיווג כללי עלול לפספס הזדמנות רלוונטית.</p></div>`;let reasons=[];if(['2to4','5plus'].includes(a.tenure))reasons.push('יש לארגון ותק - סימן בסיס שחוזר במסלולים רבים.');if(['never','unknown'].includes(a.history))reasons.push('לא מיציתם עד היום את ערוץ התמיכות באופן ברור.');if(a.history==='received')reasons.push('כבר הוכחתם יכולת לעבוד מול מסלול ממשלתי - עכשיו אפשר לבדוק הרחבה.');if(a.history==='applied')reasons.push('ניסיון הגשה קודם יכול לעזור לזהות במהירות מה השתנה ומה חסר.');if(['none','rarely','sometimes'].includes(a.monitoring))reasons.push('אין אצלכם מעקב רציף, ולכן קל לפספס חלונות הגשה קצרים.');if(a.monitoring==='professional')reasons.push('כבר יש לכם מעקב מקצועי; בדיקה נוספת יכולה להתמקד במסלולים משלימים.');if(d.entities)reasons.push('המאגר מציג פעילות ממשלתית מוכחת בתחום שבחרתם.');if(a.compliance==='yes')reasons.push('יש לכם אישור ניהול תקין תקף - תנאי סף שכבר עברתם ברוב המסלולים.');const complianceWarning=a.compliance==='no'?`<div class="data-card no-data"><strong>שימו לב: אין לכם כרגע אישור ניהול תקין תקף.</strong><p>ברוב מסלולי התמיכה זהו תנאי סף. אפשר וכדאי להמשיך ולבדוק בכל זאת, אבל שווה לטפל בזה במקביל - <a href="orderly-management.html">כל מה שצריך לדעת על ניהול תקין</a>.</p></div>`:'';main.innerHTML=`<div class="result-screen screen-enter"><p class="result-kicker tone-${r.tone}">${esc(r.kicker)}</p><h2>${esc(r.title)}</h2><p class="result-intro">${esc(r.intro)}</p>${data}${complianceWarning}<div class="reasons"><h3>למה שווה לבדוק?</h3><ul>${reasons.map(x=>`<li><span>✓</span>${esc(x)}</li>`).join('')}</ul></div>${button('בדקו מה עשוי להתאים לנו','lead','←')}<div class="share-row"><button type="button" class="secondary-button" id="share-result">שיתוף בוואטסאפ</button><button type="button" class="secondary-button" id="save-result">שמירת תמונה</button></div><p class="cross-link">עוד דבר לבדוק: האם אפשר להפחית את הארנונה של הארגון. <a href="/possible-more/arnona">לבדיקת הארנונה ›</a></p><button class="restart-button" id="reset">התחל מחדש</button></div>`;track('support_check_result_tier',{tier:r.tone})}
-    if(state.screen==='lead')main.innerHTML=`<div class="lead-screen screen-enter"><button class="close-button" id="close" aria-label="חזרה לתוצאה">×</button><span class="pill">השלב הבא</span><h2>השאירו פרטים ואחזור אליכם לשיחת היכרות קצרה</h2><p class="microcopy">בשיחה נבין מה הארגון שלכם צריך, ואם יש מי שיכול לעזור, אחבר אתכם. בלי הבטחות לפני שרואים את התמונה המלאה.</p><div class="disclosure"><strong>שקיפות לפני הכל:</strong> יש לי שיתוף פעולה עסקי עם משאבים - גיוס מענקים לעמותות, ואם תחתמו איתם אני עשוי לקבל מהם תגמול. אם זה לא יתאים לצורך שלכם, אומר לכם מראש.</div><p>הפרטים והתשובות שמילאתם נשמרים אצלי בלבד כדי לחזור אליכם ולעקוב אחרי הפנייה. לא אעביר אותם לאף גורם בלי אישורכם.</p><form id="lead-form"><label>שם מלא<input required name="name" autocomplete="name"></label><label>שם הארגון<input required name="organization" autocomplete="organization"></label><label>טלפון<input required name="phone" type="tel" autocomplete="tel"></label><div style="position:absolute;left:-9999px;top:-9999px" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>${button('שלח בקשה','submit','←')}</form></div>`;
+    if(state.screen==='lead')main.innerHTML=`<div class="lead-screen screen-enter"><button class="close-button" id="close" aria-label="חזרה לתוצאה">×</button><span class="pill">השלב הבא</span><h2>השאירו פרטים ואחזור אליכם לשיחת היכרות קצרה</h2><p class="microcopy">בשיחה נבין מה הארגון שלכם צריך, ואם יש מי שיכול לעזור, אחבר אתכם. בלי הבטחות לפני שרואים את התמונה המלאה.</p><div class="disclosure"><strong>שקיפות לפני הכל:</strong> יש לי שיתוף פעולה עסקי עם משאבים - גיוס מענקים לעמותות, ואם תחתמו איתם אני עשוי לקבל מהם תגמול. אם זה לא יתאים לצורך שלכם, אומר לכם מראש.</div><p>הפרטים והתשובות שמילאתם נשמרים אצלי בלבד כדי לחזור אליכם ולעקוב אחרי הפנייה. אם תוסיפו כתובת מייל, אשלח אליה אישור קבלה אוטומטי. לא אעביר אותם לאף גורם בלי אישורכם.</p><form id="lead-form"><label class="f-name">שם<input required name="name" autocomplete="name"></label><label class="f-phone">טלפון<input required name="phone" type="tel" autocomplete="tel"></label><label class="f-email">מייל (לא חובה)<input name="email" type="email" autocomplete="email"></label><label class="f-org">שם הארגון<input required name="organization" autocomplete="organization"></label><label class="f-amuta">מספר עמותה (לא חובה)<a class="lookup" href="https://www.guidestar.org.il/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M15.6 15.6L21 21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>חיפוש בגיידסטאר</a><input name="amutaNumber" inputmode="numeric" autocomplete="off" placeholder="58…" maxlength="12"></label><div style="position:absolute;left:-9999px;top:-9999px" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>${button('שלח בקשה','submit','←')}</form></div>`;
     if(state.screen==='thanks')main.innerHTML=`<div class="thanks-screen screen-enter"><div class="thanks-mark">✓</div><h2>קיבלתי, תודה!</h2><p>הפנייה נשלחה אליי ישירות, ואחזור אליכם בהקדם.</p><p class="mail-fallback">אם לא אחזור אליכם תוך יום עסקים, אפשר גם לשלוח ידנית ל-<a href="${state.lastMailto||'mailto:hatazpit.office@gmail.com'}" id="mail-fallback-link">hatazpit.office@gmail.com</a><button type="button" class="copy-email-btn" id="copy-lead-email">העתק כתובת</button></p>${button('בדקו ארגון נוסף','reset')}</div>`;
     
     bind();
@@ -450,7 +461,7 @@ body.new-look .progress-value{background:#0f7a6b;border-radius:99px}
       const submitBtn=document.getElementById('submit');
       if(submitBtn){submitBtn.disabled=true;submitBtn.textContent='שולח…';}
       const fd=new FormData(e.target);
-      const name=fd.get('name'), organization=fd.get('organization'), phone=fd.get('phone'), website=fd.get('website');
+      const name=fd.get('name'), organization=fd.get('organization'), phone=fd.get('phone'), email=String(fd.get('email')||'').trim(), amutaNumber=String(fd.get('amutaNumber')||'').trim(), website=fd.get('website');
       const a=state.answers, r=getResult(), d=DOMAINS[a.domain]||DOMAINS.other;
       const bodyLines=[
         'שם: '+name,
@@ -480,10 +491,12 @@ body.new-look .progress-value{background:#0f7a6b;border-radius:99px}
       gfd.append('name',name);
       gfd.append('organization',organization);
       gfd.append('phone',phone);
+      gfd.append('email',email);
+      gfd.append('amutaNumber',amutaNumber);
       gfd.append('fitLevel',r.kicker);
       gfd.append('details',details);
       gfd.append('website',website);
-      fetch('https://script.google.com/macros/s/AKfycbxAhshCkE5dELP69wMS2P9Aqk8vbm2rEzoX9sWcO2JuHwSwZL2PnTdKlDQFN7kAd5JD/exec',{method:'POST',body:gfd})
+      fetch('https://script.google.com/macros/s/AKfycbzLJD7yew-L9wMAb-XPINQZHFtWxH4HFJ8UgNJHmwzEpPX6APVfc9o-X-T6wJIXgC9s/exec',{method:'POST',body:gfd})
         .then(res=>res.json())
         .then(data=>{
           if(data.result!=='success') throw new Error(data.message||'error');
