@@ -4,6 +4,8 @@
  *  - ההחלטה נשמרת ב-localStorage תחת hatazpit_cookie_consent (accepted / declined).
  *  - אפשר לשנות החלטה בכל עת: כל אלמנט עם data-cookie-settings פותח שוב את הבאנר.
  *  - דחייה/ביטול הסכמה מכבים את המדידה ומוחקים עוגיות _ga.
+ *  - מכשיר פנימי (23.12.26): פתיחת ?internal=1 שומרת סימון מקומי בדפדפן, ומאותו רגע כל ביקור נשלח ל-GA
+ *    עם traffic_type=internal, כך שמסנן "Internal Traffic" מחריג אותו בכל רשת. ?internal=0 מבטל. הסימון נשאר בדפדפן בלבד.
  * קובץ יחיד לכל האתר: האפליקציה (layout.tsx) ועמודי public/knowledge/*.html.
  */
 (function () {
@@ -22,6 +24,19 @@
     try { localStorage.setItem(KEY, v); } catch (e) {}
   }
 
+  var INTERNAL_KEY = "hatazpit_internal";
+  function syncInternalFlag() {
+    try {
+      var m = location.search.match(/[?&]internal=([01])(?:&|$)/);
+      if (!m) return;
+      if (m[1] === "1") localStorage.setItem(INTERNAL_KEY, "1");
+      else localStorage.removeItem(INTERNAL_KEY);
+    } catch (e) {}
+  }
+  function isInternal() {
+    try { return localStorage.getItem(INTERNAL_KEY) === "1"; } catch (e) { return false; }
+  }
+
   // פיתוח מקומי (localhost או כתובת ברשת הפנימית): לא טוענים GA, כדי שבדיקות לא יזהמו את הנתונים.
   function isLocalDev() {
     var h = location.hostname;
@@ -38,7 +53,9 @@
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag("consent", "default", { analytics_storage: "granted", ad_storage: "denied" });
     window.gtag("js", new Date());
-    window.gtag("config", GA_ID, { anonymize_ip: true });
+    var cfg = { anonymize_ip: true };
+    if (isInternal()) cfg.traffic_type = "internal";
+    window.gtag("config", GA_ID, cfg);
     var s = document.createElement("script");
     s.async = true;
     s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
@@ -114,6 +131,7 @@
   }
 
   function init() {
+    syncInternalFlag();
     var c = getChoice();
     if (c === "accepted") loadGA();
     else if (c === "declined") disableGA();
