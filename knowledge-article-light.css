@@ -79,3 +79,9 @@ ol.stations .station-note{background:rgba(12,143,124,.08);border-right:3px solid
 .sources-title{font-weight:700;color:#123a32;margin:0 0 6px}
 .sources ul{margin:0 0 8px;padding-right:1.1em}
 .sources-date{margin:0;color:#4a5b56;font-size:.92em}
+
+/* קריאה בטלפון: אות גדולה וכהה יותר (29.12.26) */
+@media(max-width:680px){
+.article-layout .article-content p,.article-layout .article-content ul,.article-layout .article-content ol{font-size:19px;line-height:1.65;color:#0f1a17}
+.article-layout .article-content li{font-size:inherit;line-height:inherit;color:#0f1a17}
+}
