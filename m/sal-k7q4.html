@@ -29,7 +29,7 @@ footer{text-align:center;font-size:14px;color:#4a5b55;margin-top:18px}
 <div class="top"><b>תמיכה בסלי מזון</b><span id="step"></span></div>
 <div class="bar" id="bar"></div>
 <div id="screen"></div>
-<div class="nav"><button type="button" id="back">→ חזרה</button><button type="button" id="skip">דילוג ←</button></div>
+<div class="nav"><button type="button" id="back">→ חזרה</button><button type="button" id="reset">↺ מההתחלה</button><button type="button" id="skip">דילוג ←</button></div>
 <footer>hatazpit.co.il</footer>
 </main>
 <script>
@@ -95,7 +95,7 @@ function show(){
   const done=n===S.length,box=$("screen");box.replaceChildren();
   $("step").textContent=done?"סיכום":`${n+1} מתוך ${S.length}`;
   $("bar").replaceChildren(...S.map((s,i)=>el("i",{className:i===n?"now":a[i]})));
-  $("skip").hidden=done;$("back").style.visibility=n?"visible":"hidden";
+  $("skip").style.visibility=done?"hidden":"visible";$("reset").style.visibility=n||a.some(Boolean)?"visible":"hidden";$("back").style.visibility=n?"visible":"hidden";
   if(done){
     const name=el("input",{placeholder:"שם העמותה",value:who,oninput:e=>who=e.target.value});
     box.append(el("h1",{},"התמונה שלכם"),el("p",{className:"hint"},"לפי מה שמסרתם, "+today),
@@ -114,6 +114,7 @@ function show(){
     box.append(el("div",{className:"opts"},inp,el("button",{type:"button",className:"main",onclick:next},"המשך")));
   }else box.append(el("div",{className:"opts"},...s[3].map(([label,state],j)=>el("button",{type:"button",className:pick[n]===j?"on":"",onclick:()=>{pick[n]=j;a[n]=state;go(n+1)}},label))));
 }
+$("reset").onclick=()=>{if(a.some(Boolean)&&!confirm("למחוק את התשובות ולהתחיל מחדש?"))return;a.fill("");pick.fill(null);who="";go(0);scrollTo(0,0)};
 $("back").onclick=()=>go(n-1);$("skip").onclick=()=>go(n+1);
 show();
 </script></body></html>
